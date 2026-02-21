@@ -1,0 +1,119 @@
+/*RESET BÁSICO Elimina márgenes y padding por defecto del navegador
+mejora el control del tamaño de los elementos*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILO GENERAL DEL BODYDefine tipografía, color de fondo y color del texto*/
+body{
+    font-family: Arial, Helvetica, sans-serif; /* Tipo de letra */
+    background-color: #eef2f7; /* Color de fondo general */
+    color: #333; /* Color del texto */
+    line-height: 1.6; /* Espaciado entre líneas */
+}
+
+/* HEADER Sección superior con degradado y texto centrado */
+header{
+    background: linear-gradient(135deg, #5900ad, #ab66da); /* Fondo degradado */
+    color: white; /* Texto blanco */
+    text-align: center; /* Centra el texto */
+    padding: 30px 20px; /* Espacio interno */
+}
+
+/* Imagen dentro del header */
+header img{
+    width: 160px; /* Ancho fijo */
+    height: 160px; /* Alto fijo */
+    object-fit: cover; /* Ajusta la imagen sin deformarla */
+    border-radius: 50%; /* Hace la imagen circular */
+    margin-top: 15px; /* Espacio superior */
+    border: 4px solid white; /* Borde blanco */
+    box-shadow: 0 6px 15px rgba(14, 5, 15, 0.288); /* Sombra */
+}
+
+/* Título principal */
+header h1{
+    margin-bottom: 10px; /* Espacio debajo del título */
+    letter-spacing: 1px; /* Separación entre letras */
+}
+
+/* MAINContenedor principal del contenido */
+main{
+    width: 90%; /* Ocupa el 90% del ancho */
+    max-width: 1000px; /* Máximo ancho */
+    margin: auto; /* Centra el contenido */
+    padding: 20px; /* Espaciado interno */
+}
+
+/* SECCIONES Cada bloque de contenido (Perfil, Habilidades, etc.) */
+section{
+    background: white; /* Fondo blanco */
+    margin: 20px 0; /* Espacio arriba y abajo */
+    padding: 20px; /* Espacio interno */
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15); /* Sombra ligera */
+    transition: transform 0.25s, box-shadow 0.25s; /* Animación suave */
+}
+
+/* Efecto cuando el mouse pasa sobre la sección */
+section:hover{
+    transform: translateY(-5px); /* Eleva ligeramente */
+    box-shadow: 0 8px 22px rgba(0,0,0,0.25); /* Sombra más fuerte */
+}
+
+/* Títulos de cada sección */
+section h2{
+    color: #840296; /* Color azul */
+    margin-bottom: 12px; /* Espacio inferior */
+    border-bottom: 2px solid #840296; /* Línea decorativa */
+    padding-bottom: 5px;
+}
+
+/* LISTAS (HABILIDADES)*/
+ul{
+    padding-left: 20px; /* Sangría de la lista */
+}
+
+li{
+    margin-bottom: 6px; /* Espacio entre elementos */
+}
+
+/* ARTICLES (Experiencia y estudios)*/
+article{
+    background: #f7f9fc; /* Fondo gris claro */
+    margin-top: 15px; /* Espacio superior */
+    padding: 15px; /* Espacio interno */
+    border-left: 5px solid #840296; /* Línea decorativa lateral */
+    border-radius: 6px;
+    transition: background 0.3s; /* Animación suave */
+}
+
+/* Efecto hover en artículos */
+article:hover{
+    background: #e9f1ff; /* Cambia color al pasar el mouse */
+}
+
+article h3{
+    color: #840296; /* Azul oscuro */
+    margin-bottom: 5px;
+}
+
+/* FOOTER Parte inferior con información de contacto */
+footer{
+    background: #1a1a1a; /* Fondo oscuro */
+    color: white; /* Texto blanco */
+    text-align: center; /* Texto centrado */
+    padding: 25px; /* Espacio interno */
+    margin-top: 30px; /* Separación del contenido */
+}
+
+footer h2{
+    margin-bottom: 10px;
+    color: #840296;
+}
+
+footer p{
+    margin: 5px 0; /* Espacio entre líneas */
+}
